@@ -1,0 +1,7 @@
+expediente,categoria,importe,observacion
+00123,Obras,0.10,Registro sintético A
+00124,Obras,0.20,Registro sintético B
+00125,Servicios,0.30,Registro sintético C
+00126,Servicios,N/D,Valor no disponible
+00127,Obras,incorrecto,Texto no numérico
+00128,Servicios,10000000000000001,Entero grande sintético

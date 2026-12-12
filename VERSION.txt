@@ -1,0 +1,5 @@
+LabForense 0.2 Alpha
+Status: experimental reconstruction; not certified; not for real evidence.
+Python target: 3.13
+Streamlit: 1.68.0
+DuckDB: 2.0.0
